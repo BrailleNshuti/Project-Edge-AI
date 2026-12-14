@@ -32,6 +32,19 @@ title page and AI-tool disclosure are personalized, and the document uses proper
 front-matter (lowercase Roman) / body (Arabic, starting at 1) / back-matter (Roman,
 continuing the front matter) page numbering across three real Word sections.
 
+## Verify the reported device results
+
+| Check | Setup | Recorded result |
+|---|---|---|
+| Inference latency | Safari on iPhone 11 Pro, 15 benchmark passes | Face detection 577 ms, age/gender 220 ms, expression 6.39 s |
+| Evaluation accuracy | Same phone, separate 20-photo evaluation | Age bucket 85%, gender 65%, happy/sad expression 60% |
+
+From a clean checkout, run `python evaluation/generate_performance_table.py` to
+rebuild the comparison table from [recorded results](evaluation/edge_results.json).
+The command reproduces the table, not a new experiment. A fresh measurement uses the
+app's Benchmark tab on the target phone. The 20-photo sample is too small to
+generalize subgroup performance; desktop, training, and phone results are separate.
+
 ## What's here
 
 ```
