@@ -1,0 +1,9 @@
+# Third-party historical artifacts
+
+The historical project includes these third-party components. They remain subject to their own upstream terms; this notice does not license this project's original source code. The current source-only synthetic showcase does not require the historical binary files.
+
+- TensorFlow.js 4.22.0 (`web_app/lib/tf.min.js`), Google LLC and original contributors. Apache License 2.0. Exact official npm tarball distributed file; source: https://github.com/tensorflow/tfjs/tree/tfjs-v4.22.0 . Full upstream license: `tensorflow-tfjs-LICENSE`.
+- TensorFlow.js Models BlazeFace 0.1.0 JavaScript wrapper (`web_app/lib/blazeface.min.js`), Google LLC and original contributors. Apache License 2.0. Exact npm `dist/blazeface.min.umd.js` content under a local filename; source: https://github.com/tensorflow/tfjs-models/tree/blazeface-v0.1.0 . Full upstream license: `tensorflow-tfjs-models-LICENSE`. This notice is for JavaScript wrapper code, not any graph or trained model weights.
+- Gradle 8.7 wrapper files (`android_app/gradle/wrapper/gradle-wrapper.jar`, `android_app/gradlew`, `android_app/gradlew.bat`), original authors. Apache License 2.0. JAR matches the official release; scripts retain original Apache headers and differ from upstream release-root scripts in one wrapper-configuration line each. Source: https://github.com/gradle/gradle/tree/v8.7.0 . Full upstream license: `gradle-gradle-LICENSE`.
+
+Canonical Apache License 2.0: `Apache-2.0.txt`. Each upstream release root had its own LICENSE and no `NOTICE`/`NOTICE.txt` at the two checked names. Preserve any further upstream notices carried inside the actual artifacts; the original historical artifacts and their notices are unmodified. Retention of these historical files does not establish redistribution permission for any dataset, course PDF, individual photo, or trained classifier.

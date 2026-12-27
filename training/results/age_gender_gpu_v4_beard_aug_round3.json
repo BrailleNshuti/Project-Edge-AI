@@ -1,0 +1,26 @@
+{
+  "tag": "gpu_v4_beard_aug_round3",
+  "alpha": 0.35,
+  "model_name": "age_gender_model",
+  "beard_augment": true,
+  "epochs": 15,
+  "finetune_epochs": 10,
+  "batch_size": 32,
+  "train_seconds": 307.95583510398865,
+  "seconds_per_epoch": 12.318233404159546,
+  "test_metrics": {
+    "age_loss": 119.09886932373047,
+    "age_mae": 7.895401954650879,
+    "gender_accuracy": 0.8679881691932678,
+    "gender_loss": 0.30725452303886414,
+    "loss": 0.6096474528312683,
+    "age_bucket_accuracy": 0.9245044285111768
+  },
+  "final_val_metrics": {
+    "val_age_loss": 101.29148864746094,
+    "val_age_mae": 7.357059955596924,
+    "val_gender_accuracy": 0.8565400838851929,
+    "val_gender_loss": 0.3315470516681671,
+    "val_loss": 0.5885781049728394
+  }
+}

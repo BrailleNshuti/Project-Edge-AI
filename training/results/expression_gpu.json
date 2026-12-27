@@ -1,0 +1,28 @@
+{
+  "tag": "gpu",
+  "alpha": 0.35,
+  "model_name": "expression_model",
+  "epochs": 20,
+  "finetune_epochs": 20,
+  "fine_tune_layers": "all",
+  "batch_size": 32,
+  "train_seconds": 670.7645020484924,
+  "seconds_per_epoch": 16.76911255121231,
+  "test_metrics": {
+    "accuracy": 0.5642066597938538,
+    "loss": 1.2221699953079224
+  },
+  "final_val_metrics": {
+    "val_accuracy": 0.5965300798416138,
+    "val_loss": 1.1913655996322632
+  },
+  "best_val_accuracy": 0.5965300798416138,
+  "labels": [
+    "Angry",
+    "Fear",
+    "Happy",
+    "Sad",
+    "Surprise",
+    "Neutral"
+  ]
+}
